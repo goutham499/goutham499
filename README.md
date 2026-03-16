@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Goutham 👋
 
-<!--
-**goutham499/goutham499** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year CSE Student  
+💻 Interested in AI, Machine Learning and Backend Development
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- C++
+- Data Structures & Algorithms
+- Django
+- Machine Learning
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+🔹 Fake News Detection using ML  
+🔹 AI Blockchain EMR System  
+🔹 Stock Price Prediction using LSTM  
+🔹 Hostel Booking Web Application
+
+## Currently Learning
+- Advanced Machine Learning
+- Backend Development (Node.js)
+
+## Connect with me
+LinkedIn: your-link  
+Email: your-email
